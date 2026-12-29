@@ -1,0 +1,39 @@
+# --- Unreal Engine generated folders ---
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+Plugins/*/Saved/
+
+# --- Visual Studio & JetBrains Rider ---
+.vs/
+.idea/
+.vscode/
+*.sln
+*.slnx
+*.suo
+*.opensdf
+*.sdf
+*.cachefile
+*.VC.db
+*.VC.opendb
+*.DotSettings.user
+*.code-workspace
+
+# --- Compiled scratch / debug outputs ---
+# (Do NOT add a blanket *.lib rule, or Git will ignore spark_dsg.lib in ThirdParty!)
+*.exp
+*.obj
+*.pdb
+*.log
+*.dmp
+
+# --- OS clutter ---
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# --- Optional: local-only exported scenes or huge third-party packs ---
+# Content/SomeHugeDownloadedPack/
