@@ -12,6 +12,7 @@ public class project_5_7 : ModuleRules
 
 		PrivateDependencyModuleNames.AddRange(new string[] { "Slate", "SlateCore" });
 
+		PublicIncludePaths.Add(ModuleDirectory);
 		CppStandard = CppStandardVersion.Cpp20;
 		bEnableExceptions = true;
 		// Uncomment if you are using Slate UI
